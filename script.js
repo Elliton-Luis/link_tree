@@ -4,7 +4,7 @@
  * ==========================================================================
  */
 
-// 1. Catálogo Completo dos 14 Aplicativos
+// 1. Catálogo Completo dos 21 Aplicativos
 const APPS = [
   {
     id: "blog-aletheia",
@@ -187,6 +187,97 @@ const APPS = [
     tag: "Rotas de Aprendizado",
     icon: "🔗",
     color: "#00b4d8"
+  },
+  {
+    id: "fps-game",
+    title: "FPS Game",
+    exe: "fpsgame.exe",
+    url: "https://fpsgame-ochre.vercel.app/",
+    slogan: "Entre na arena e dispute partidas frenéticas",
+    pitch: "Shooter multiplayer de ação rápida, com modos de jogo variados e armas especiais de cola e gravidade.",
+    badge: "🎯 Shooter em Destaque",
+    rating: "5.0 ★★★★★",
+    tag: "FPS & Ação",
+    icon: "🔫",
+    color: "#d62828"
+  },
+  {
+    id: "chaos-democracy",
+    title: "Chaos Democracy",
+    exe: "chaosdemocracy.exe",
+    url: "https://chaos-democracy.vercel.app/",
+    slogan: "Caos, estratégia e combate em uma só arena",
+    pitch: "Shooter de arena com modos variados e armas especiais que mudam o ritmo de cada confronto.",
+    badge: "⚡ Ação / Arena",
+    rating: "5.0 ★★★★★",
+    tag: "Shooter & Combate",
+    icon: "💥",
+    color: "#e76f51"
+  },
+  {
+    id: "caos-democracy",
+    title: "Caos Democracy",
+    exe: "caosdemocracy.exe",
+    url: "https://caosdemocracy.vercel.app/",
+    slogan: "Explore arenas minimalistas e entre no combate",
+    pitch: "Uma versão visual renovada com backgrounds minimalistas para arenas, plataformas e personagens.",
+    badge: "🧩 Arena Minimalista",
+    rating: "5.0 ★★★★★",
+    tag: "Shooter & Arena",
+    icon: "🏟️",
+    color: "#6d597a"
+  },
+  {
+    id: "potato-game",
+    title: "Potato Game",
+    exe: "potatogame.exe",
+    url: "https://potatogame.vercel.app/",
+    slogan: "Arenas insanas e partidas imprevisíveis",
+    pitch: "Jogo de combate com novas arenas — Torres Neon, Pinball Turbo e Bunker Subterrâneo — além de modo de mapa aleatório.",
+    badge: "🥔 Novas Arenas",
+    rating: "5.0 ★★★★★",
+    tag: "Ação & Party Game",
+    icon: "🥔",
+    color: "#f4a261"
+  },
+  {
+    id: "stick-game",
+    title: "Stick Game",
+    exe: "stickgame.exe",
+    url: "https://stick-game-weld.vercel.app/",
+    slogan: "Carregue o golpe e lance seus rivais para longe",
+    pitch: "Combate de personagens stick com martelo de mega-impacto carregável, aura de preparação e onda de choque.",
+    badge: "🔨 Mega Impacto",
+    rating: "5.0 ★★★★★",
+    tag: "Combate & Física",
+    icon: "🥊",
+    color: "#457b9d"
+  },
+  {
+    id: "sif-fight",
+    title: "SIF Fight",
+    exe: "siffight.exe",
+    url: "https://jujutsu-fight.vercel.app/",
+    slogan: "Enfrente seus rivais em duelos online",
+    pitch: "Luta online 1v1 por conexão P2P, com salas por convite, sincronização em tempo real e reconciliação suave dos movimentos.",
+    badge: "🌐 Online P2P",
+    rating: "5.0 ★★★★★",
+    tag: "Luta & Multiplayer",
+    icon: "🥋",
+    color: "#7209b7"
+  },
+  {
+    id: "fut-sif",
+    title: "FUT SIF",
+    exe: "futsif.exe",
+    url: "https://fut-sif.vercel.app/",
+    slogan: "Monte seu duelo e desafie alguém online",
+    pitch: "Futebol 1v1 online via P2P, com sala por código, link de convite e predição local para uma partida responsiva.",
+    badge: "⚽ Online 1v1",
+    rating: "5.0 ★★★★★",
+    tag: "Futebol & Multiplayer",
+    icon: "⚽",
+    color: "#2a9d8f"
   }
 ];
 
